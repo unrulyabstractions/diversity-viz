@@ -5,7 +5,6 @@ from __future__ import annotations
 from diversity_viz.app_settings import DEFAULT_JUDGE_PROMPT, DEFAULT_JUDGE_TEXT
 from diversity_viz.common.ui.ui_text_config import (
     APP_TITLE_HTML,
-    GITHUB_URL,
     MODE_TITLE_DYNAMICS,
     MODE_TITLE_JUDGE,
     MODE_TITLE_TREE,
@@ -47,9 +46,7 @@ def get_landing_html() -> str:
             </div>
         </div>
         <div class="landing-hero">
-            <a href="{GITHUB_URL}" target="_blank" class="hero-link">
-                <h1 class="hero-title">{APP_TITLE_HTML}</h1>
-            </a>
+            <h1 class="hero-title">{APP_TITLE_HTML}</h1>
         </div>
     </div>
 </div>

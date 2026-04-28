@@ -1,7 +1,4 @@
-"""
-Queering NLP Bias! - Experiments and Intuitions
-
-"""
+"""diversity-viz - interactive visualizations for normativity in LM outputs."""
 
 # Auto-export all public symbols from submodules
 import importlib

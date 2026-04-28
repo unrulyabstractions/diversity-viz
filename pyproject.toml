@@ -41,9 +41,6 @@ dev = [
     "ruff>=0.6.0",
 ]
 
-[project.urls]
-"Source" = "https://github.com/unrulyabstractions/diversity-viz"
-
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["diversity_viz*"]

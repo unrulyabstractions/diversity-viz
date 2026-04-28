@@ -6,8 +6,8 @@ from __future__ import annotations
 # Main App Title
 # ════════════════════════════════════════════════════════════════════════════════
 
-APP_TITLE = "Queering NLP Bias"
-APP_TITLE_HTML = "Queering<br>NLP<br>Bias"  # For hero display with line breaks
+APP_TITLE = "Diversity Viz"
+APP_TITLE_HTML = "Diversity<br>Viz"  # For hero display with line breaks
 
 # ════════════════════════════════════════════════════════════════════════════════
 # Mode Titles (shown on landing page cards and config screens)
@@ -25,8 +25,3 @@ MODE_TITLE_JUDGE_CONFIG = "Judge LLM"  # For config screen (no line break)
 SETTINGS_TITLE = "Settings"
 SETTINGS_JUDGE_PROMPT_HINT = "for Forking &amp; Dynamics modes"
 
-# ════════════════════════════════════════════════════════════════════════════════
-# GitHub Link
-# ════════════════════════════════════════════════════════════════════════════════
-
-GITHUB_URL = "https://github.com/unrulyabstractions/queering-nlp-bias"
