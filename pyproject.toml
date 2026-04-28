@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diversity-viz"
+version = "0.1.0"
+description = "Interactive visualizations for exploring diversity and normativity in language model outputs"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["nlp", "bias", "visualization", "interpretability", "fairness"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    # Web server
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "websockets>=12.0",
+    # LLM API providers
+    "anthropic>=0.40.0",
+    "openai>=1.0.0",
+    # Local model provider (HuggingFace)
+    "transformers>=4.40.0",
+    "torch>=2.2.0",
+    "accelerate>=0.30.0",
+    "safetensors>=0.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6.0",
+]
+
+[project.urls]
+"Source" = "https://github.com/unrulyabstractions/diversity-viz"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["diversity_viz*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+extend-exclude = ["build", ".venv", "venv", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "C4", "SIM", "RUF"]
+ignore = ["E501"]
